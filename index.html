@@ -37,36 +37,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .status{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:#e2e8f0;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);border-radius:999px;padding:6px 14px;margin:0 0 22px}
 .status i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18);flex:none}
 
-/* featured: football field */
-.feature{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px;margin:0 0 28px}
-.feature .ctx{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:var(--mute);font-weight:600;margin:0 0 6px}
-.feature h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:24px;color:var(--navy);margin:0 0 6px}
-.feature .sub{color:var(--body);font-size:15px;margin:0 0 22px;max-width:720px}
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 26px}
-.kpi{background:var(--soft);border-radius:8px;padding:12px 14px}
-.kpi b{display:block;font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:24px;color:var(--navy);line-height:1.2}
-.kpi span{font-size:12.5px;color:var(--mute)}
-.kpi.fv{background:var(--navy)}.kpi.fv b{color:#fff}.kpi.fv span{color:#cbd5e1}
-.ff{--lab:200px;position:relative;font-size:13.5px}
-.ff .row{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);align-items:center;gap:0;min-height:40px}
-.ff .row.grp{min-height:28px;font-size:11.5px;text-transform:uppercase;letter-spacing:1.1px;color:var(--mute);font-weight:700}
-.ff .lab{color:var(--ink);padding-right:14px}
-.ff .lab small{color:var(--mute);font-size:12px}
-.ff .trk{position:relative;height:18px}
-.ff .bar{position:absolute;top:0;height:18px;border-radius:3px;background:var(--navy)}
-.ff .bar.m{background:#8aa1c1}.ff .bar.w{background:var(--gold)}
-.ff .bar em{background:#fff;padding:0 2px;position:absolute;top:50%;transform:translateY(-50%);font-style:normal;font-size:12px;color:var(--body);white-space:nowrap;font-variant-numeric:tabular-nums}
-.ff .bar em.l{right:100%;margin-right:6px}.ff .bar em.r{left:100%;margin-left:6px}
-.ff .vl{position:absolute;top:0;bottom:30px;width:0;border-left:2px solid var(--gold);left:calc(var(--lab) + (100% - var(--lab)) * var(--p))}
-.ff .vl.mk{border-left:2px dashed var(--mute)}
-.ff .vl span{position:absolute;top:2px;transform:translateX(calc(-100% - 6px));font-size:11.5px;font-weight:700;white-space:nowrap;color:var(--navy);background:#fff;padding:0 4px}
-.ff .vl.mk span{transform:translateX(6px);color:var(--mute)}
-.ff .axis{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);margin-top:6px}
-.ff .ticks{position:relative;height:22px;border-top:1px solid var(--line)}
-.ff .ticks span{position:absolute;top:4px;transform:translateX(-50%);font-size:12px;color:var(--mute)}
-.ff .ticks span:first-child{transform:none}.ff .ticks span:last-child{transform:translateX(-100%)}
-.ff-top{height:26px}
-.note{font-size:12.5px;color:var(--mute);margin:14px 0 0}
 
 /* hero */
 .hero{background:linear-gradient(140deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:84px 0 0}
@@ -119,6 +89,13 @@ h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2
 .card .out{font-size:14.5px;color:var(--ink);background:var(--soft);border-left:3px solid var(--gold);padding:10px 12px;border-radius:0 6px 6px 0}
 .card .out b{color:var(--navy)}
 .tags{margin-top:auto;padding-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.dl{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--navy);border:1px solid #cbd5e1;border-radius:6px;padding:7px 12px;background:#fff}
+.dl:hover{text-decoration:none;border-color:var(--navy);background:var(--soft)}
+.dl b{font-size:11px;letter-spacing:.6px;color:#fff;background:var(--navy);border-radius:3px;padding:1px 5px}
+.dl b.x{background:#1d6f42}
+.dl small{font-weight:400;color:var(--mute)}
+.soon{font-size:13px;color:var(--mute);align-self:center}
 .tag{display:inline-block;font-size:12px;color:var(--navy);background:#eef2f7;border-radius:4px;padding:2px 8px;margin:0 4px 4px 0;font-weight:500}
 
 /* skills */
@@ -143,17 +120,6 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
   .facts{grid-template-columns:1fr 1fr}
   .fact:nth-child(3){padding-left:0;border-left:0}
   .fact:nth-child(n+3){border-top:1px solid rgba(255,255,255,.15)}
-}
-@media(max-width:760px){
-  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .ff{--lab:0px}
-  .ff .row{grid-template-columns:1fr;min-height:0;padding:6px 0}
-  .ff .row.grp{padding-top:12px}
-  .ff .lab{padding:0 6px 2px 0;margin-bottom:4px;justify-self:start;position:relative;z-index:1;background:#fff}
-  .ff .trk{margin:0 40px}
-  .ff .ticks{margin:0 40px}
-  .ff .vl{left:calc(40px + (100% - 80px) * var(--p))}
-  .feature{padding:22px 18px}
 }
 @media(max-width:640px){
   html{scroll-padding-top:112px}
@@ -287,32 +253,6 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
       <p class="eyebrow"><span lang="it">Progetti</span><span lang="en">Projects</span></p>
       <h2><span lang="it">Lavori selezionati</span><span lang="en">Selected work</span></h2>
     </div>
-    <div class="feature">
-      <p class="ctx"><span lang="it">In evidenza · progetto di gruppo (6 persone) · data di valutazione 31/12/2025</span><span lang="en">Featured · group project (team of 6) · valuation date 31 Dec 2025</span></p>
-      <h3><span lang="it">BAE Systems: football field e raccomandazione d'offerta</span><span lang="en">BAE Systems: football field and offer recommendation</span></h3>
-      <p class="sub"><span lang="it">Valore per azione implicito per metodo: due DCF (60% del peso) e multipli forward 2026E (40%). Il fair value ponderato è sotto il prezzo di mercato, quindi per un acquirente la raccomandazione è aprire sotto il prezzo e fissare un limite massimo.</span><span lang="en">Implied value per share by method: two DCFs (60% weight) and 2026E forward multiples (40%). The weighted fair value sits below the market price, so the buyer's recommendation is to open below market and set a walk-away price.</span></p>
-      <div class="kpis">
-        <div class="kpi fv"><b data-num data-it="£15,50" data-en="£15.50">£15.50</b><span><span lang="it">fair value per azione</span><span lang="en">fair value per share</span></span></div>
-        <div class="kpi"><b data-num data-it="£17,14" data-en="£17.14">£17.14</b><span><span lang="it">prezzo di mercato (fair value −9,6%)</span><span lang="en">market price (fair value 9.6% below)</span></span></div>
-        <div class="kpi"><b data-num data-it="£13,50" data-en="£13.50">£13.50</b><span><span lang="it">offerta di apertura</span><span lang="en">opening offer</span></span></div>
-        <div class="kpi"><b data-num data-it="£18,00" data-en="£18.00">£18.00</b><span><span lang="it">prezzo di walk-away</span><span lang="en">walk-away price</span></span></div>
-      </div>
-      <div class="ff" role="img" aria-label="Football field: DCF FCFO £11.60–15.27, DCF FCFE £14.14–17.52, EV/EBITDA 2026E £16.04–22.90, P/E 2026E £14.57–19.44, weighted range £13.50–18.00; fair value £15.50, market price £17.14">
-        <div class="ff-top"></div>
-        <div class="vl" style="--p:.3667"><span>FV £15.50</span></div>
-        <div class="vl mk" style="--p:.476"><span><span lang="it">Mercato £17.14</span><span lang="en">Market £17.14</span></span></div>
-        <div class="row grp"><div class="lab"><span lang="it">Valore intrinseco · 60%</span><span lang="en">Intrinsic value · 60%</span></div><div></div></div>
-        <div class="row"><div class="lab">DCF asset-side (FCFO) <small>· 40%</small></div><div class="trk"><div class="bar" style="left:10.67%;width:24.47%"><em class="l">11.60</em><em class="r">15.27</em></div></div></div>
-        <div class="row"><div class="lab">DCF equity-side (FCFE) <small>· 20%</small></div><div class="trk"><div class="bar" style="left:27.6%;width:22.53%"><em class="l">14.14</em><em class="r">17.52</em></div></div></div>
-        <div class="row grp"><div class="lab"><span lang="it">Multipli forward · 40%</span><span lang="en">Forward multiples · 40%</span></div><div></div></div>
-        <div class="row"><div class="lab">EV/EBITDA 2026E <small>· 20%</small></div><div class="trk"><div class="bar m" style="left:40.27%;width:45.73%"><em class="l">16.04</em><em class="r">22.90</em></div></div></div>
-        <div class="row"><div class="lab">P/E 2026E <small>· 20%</small></div><div class="trk"><div class="bar m" style="left:30.47%;width:32.4%"><em class="l">14.57</em><em class="r">19.44</em></div></div></div>
-        <div class="row grp"><div class="lab"><span lang="it">Sintesi</span><span lang="en">Summary</span></div><div></div></div>
-        <div class="row"><div class="lab"><span lang="it">Range di valutazione ponderato</span><span lang="en">Weighted valuation range</span></div><div class="trk"><div class="bar w" style="left:23.33%;width:30%"><em class="l">13.50</em><em class="r">18.00</em></div></div></div>
-        <div class="axis"><div></div><div class="ticks"><span style="left:0">£10</span><span style="left:33.33%">£15</span><span style="left:66.67%">£20</span><span style="left:100%">£25</span></div></div>
-      </div>
-      <p class="note"><span lang="it">Range DCF: analisi di sensitività su WACC/Ke e crescita perpetua. Range dei multipli: primo-terzo quartile dei peer. Fonte: report di valutazione del gruppo, dicembre 2026.</span><span lang="en">DCF ranges: sensitivity to WACC/Ke and perpetual growth. Multiples ranges: peer first-to-third quartile. Source: team valuation report, December 2026.</span></p>
-    </div>
     <div class="cards">
       <div class="card">
         <p class="ctx"><span lang="it">Corso di Business Valuation · team di 6 · dic 2026</span><span lang="en">Business Valuation course · team of 6 · Dec 2026</span></p>
@@ -320,6 +260,7 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
         <p><span lang="it">Report di valutazione su un gruppo britannico dell'aerospazio e della difesa. Abbiamo riclassificato i bilanci 2021–2025, costruito previsioni fino al 2030 e stimato il WACC con un beta bottom-up; il DCF asset-side ed equity-side è stato verificato con multipli EV/EBITDA e P/E e con transazioni precedenti.</span><span lang="en">Valuation report on a British aerospace and defence group. We restated the 2021–2025 financials, built forecasts to 2030 and estimated the WACC with a bottom-up beta; the asset-side and equity-side DCF was cross-checked against EV/EBITDA and P/E multiples and precedent transactions.</span></p>
         <p class="out"><span lang="it"><b>Risultato:</b> fair value di £15,50 per azione, il 9,6% sotto il prezzo di mercato; offerta di apertura raccomandata a £13,50.</span><span lang="en"><b>Outcome:</b> fair value of £15.50 per share, 9.6% below the market price; recommended opening offer of £13.50.</span></p>
         <div class="tags"><span class="tag">DCF</span><span class="tag">WACC</span><span class="tag"><span lang="it">Multipli</span><span lang="en">Multiples</span></span><span class="tag">Excel</span></div>
+        <div class="links"><a class="dl" href="works/BAE_Systems_Valuation_Model.xlsx" download><b class="x">XLSX</b><span lang="it">Modello di valutazione</span><span lang="en">Valuation model</span> <small>DCF · WACC · <span lang="it">multipli</span><span lang="en">multiples</span></small></a></div>
       </div>
       <div class="card">
         <p class="ctx"><span lang="it">Metodologia finanziaria · apr 2026 – oggi</span><span lang="en">Financial methodology · Apr 2026 – present</span></p>
@@ -345,17 +286,20 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
       <div class="card">
         <p class="ctx"><span lang="it">Tesi triennale · Bocconi · lug 2026</span><span lang="en">BSc dissertation · Bocconi · Jul 2026</span></p>
         <h3><span lang="it">ETF obbligazionari perpetui e a scadenza</span><span lang="en">Perpetual vs target-maturity bond ETFs</span></h3>
-        <p><span lang="it">Analisi empirica che confronta le due famiglie di ETF obbligazionari per profilo rischio/rendimento e comportamento nelle fasi di stress di mercato.</span><span lang="en">An empirical study comparing the two families of bond ETFs by risk/return profile and by behaviour during periods of market stress.</span></p>
+        <p><span lang="it">Come funzionano gli ETF obbligazionari (creation-redemption, ruolo degli authorized participant, basket mismatch) e cosa cambia con gli ETF a scadenza definita, il cui pull-to-par riduce la duration fino a zero. Nella parte empirica, sul periodo 2021–2025, segnato da forti cambiamenti nella politica dei tassi della Fed, confronto ETF perpetui e a scadenza su corporate bond investment grade USA, usando volatilità rolling a 60 giorni e maximum drawdown.</span><span lang="en">How bond ETFs work (creation-redemption, the role of authorised participants, basket mismatch) and what changes with target-maturity ETFs, whose pull-to-par takes duration down to zero. The empirical part covers 2021–2025, a period of major Fed rate moves, comparing perpetual and target-maturity ETFs on US investment-grade corporate bonds using 60-day rolling volatility and maximum drawdown.</span></p>
+        <p class="out"><span lang="it"><b>Risultato:</b> gli ETF a scadenza riducono progressivamente il rischio di tasso avvicinandosi alla scadenza, con un profilo di rischio più efficace dei fondi perpetui nelle fasi di volatilità macro.</span><span lang="en"><b>Finding:</b> target-maturity ETFs progressively reduce interest-rate risk as they approach maturity, offering a more effective risk profile than perpetual funds in volatile macro conditions.</span></p>
         <div class="tags"><span class="tag">Fixed income</span><span class="tag">ETF</span><span class="tag"><span lang="it">Analisi empirica</span><span lang="en">Empirical analysis</span></span></div>
+        <div class="links"><a class="dl" href="works/Cosimo_Gigante_BSc_Thesis_Bond_ETFs.pdf" target="_blank" rel="noopener"><b>PDF</b><span lang="it">Leggi la tesi</span><span lang="en">Read the thesis</span> <small><span lang="it">37 pagine</span><span lang="en">37 pages</span></small></a></div>
       </div>
-    </div>
       <div class="card">
         <p class="ctx"><span lang="it">Risk Management with Derivatives · team di 5 · feb–giu 2026</span><span lang="en">Risk Management with Derivatives · team of 5 · Feb–Jun 2026</span></p>
         <h3><span lang="it">CAT bond e derivati assicurativi</span><span lang="en">CAT bonds &amp; insurance-linked derivatives</span></h3>
         <p><span lang="it">Per un assicuratore esposto al rischio sismico abbiamo progettato una protezione su due livelli: un CAT bond parametrico per gli eventi estremi, con probabilità annua pari o inferiore all'1%, e un catastrophe swap OTC per le esposizioni concentrate su singole faglie.</span><span lang="en">For an insurer exposed to seismic risk, we designed two-layer protection: a parametric CAT bond for extreme events with an annual probability of 1% or less, and an OTC catastrophe swap for exposures concentrated on specific fault lines.</span></p>
         <p class="out"><span lang="it"><b>Risultato:</b> spread equi e basis risk stimati con i modelli CRR e di credit derivatives; rischi residui (basis, rollover, coverage gap) individuati con le possibili mitigazioni.</span><span lang="en"><b>Outcome:</b> fair spreads and basis risk assessed with CRR and credit-derivatives frameworks; residual basis, rollover and coverage-gap risks identified, with mitigants.</span></p>
         <div class="tags"><span class="tag"><span lang="it">Derivati</span><span lang="en">Derivatives</span></span><span class="tag">Structuring</span><span class="tag">ILS</span></div>
+        <div class="links"><a class="dl" href="works/CAT_Bond_Pricing_Model.xlsx" download><b class="x">XLSX</b><span lang="it">Modello di pricing</span><span lang="en">Pricing model</span> <small>CRR · CAT bond · <span lang="it">sensitività</span><span lang="en">sensitivities</span></small></a></div>
       </div>
+    </div>
   </div>
 </section>
 
