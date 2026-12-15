@@ -26,10 +26,47 @@ header.nav{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filte
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:700;color:var(--navy);letter-spacing:.2px}
 .logo:hover{text-decoration:none}
-.nav nav{display:flex;gap:22px;align-items:center;font-size:14px}
+.nav nav{display:flex;gap:22px;align-items:center;font-size:14px;margin:0 22px 0 auto}
 .nav nav a{color:var(--mute)}.nav nav a:hover{color:var(--navy);text-decoration:none}
 .lang{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;color:var(--navy);font-weight:700;letter-spacing:.5px}
 .lang:hover{border-color:var(--navy)}
+.nav .right{display:flex;align-items:center;gap:22px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:var(--navy);padding:8px 14px;border-radius:6px;z-index:20}
+.skip:focus{left:12px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:13px;color:#e2e8f0;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);border-radius:999px;padding:6px 14px;margin:0 0 22px}
+.status i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.18);flex:none}
+
+/* featured: football field */
+.feature{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px;margin:0 0 28px}
+.feature .ctx{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:var(--mute);font-weight:600;margin:0 0 6px}
+.feature h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:24px;color:var(--navy);margin:0 0 6px}
+.feature .sub{color:var(--body);font-size:15px;margin:0 0 22px;max-width:720px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 26px}
+.kpi{background:var(--soft);border-radius:8px;padding:12px 14px}
+.kpi b{display:block;font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:24px;color:var(--navy);line-height:1.2}
+.kpi span{font-size:12.5px;color:var(--mute)}
+.kpi.fv{background:var(--navy)}.kpi.fv b{color:#fff}.kpi.fv span{color:#cbd5e1}
+.ff{--lab:200px;position:relative;font-size:13.5px}
+.ff .row{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);align-items:center;gap:0;min-height:40px}
+.ff .row.grp{min-height:28px;font-size:11.5px;text-transform:uppercase;letter-spacing:1.1px;color:var(--mute);font-weight:700}
+.ff .lab{color:var(--ink);padding-right:14px}
+.ff .lab small{color:var(--mute);font-size:12px}
+.ff .trk{position:relative;height:18px}
+.ff .bar{position:absolute;top:0;height:18px;border-radius:3px;background:var(--navy)}
+.ff .bar.m{background:#8aa1c1}.ff .bar.w{background:var(--gold)}
+.ff .bar em{background:#fff;padding:0 2px;position:absolute;top:50%;transform:translateY(-50%);font-style:normal;font-size:12px;color:var(--body);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ff .bar em.l{right:100%;margin-right:6px}.ff .bar em.r{left:100%;margin-left:6px}
+.ff .vl{position:absolute;top:0;bottom:30px;width:0;border-left:2px solid var(--gold);left:calc(var(--lab) + (100% - var(--lab)) * var(--p))}
+.ff .vl.mk{border-left:2px dashed var(--mute)}
+.ff .vl span{position:absolute;top:2px;transform:translateX(calc(-100% - 6px));font-size:11.5px;font-weight:700;white-space:nowrap;color:var(--navy);background:#fff;padding:0 4px}
+.ff .vl.mk span{transform:translateX(6px);color:var(--mute)}
+.ff .axis{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);margin-top:6px}
+.ff .ticks{position:relative;height:22px;border-top:1px solid var(--line)}
+.ff .ticks span{position:absolute;top:4px;transform:translateX(-50%);font-size:12px;color:var(--mute)}
+.ff .ticks span:first-child{transform:none}.ff .ticks span:last-child{transform:translateX(-100%)}
+.ff-top{height:26px}
+.note{font-size:12.5px;color:var(--mute);margin:14px 0 0}
 
 /* hero */
 .hero{background:linear-gradient(140deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:84px 0 0}
@@ -107,9 +144,24 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
   .fact:nth-child(3){padding-left:0;border-left:0}
   .fact:nth-child(n+3){border-top:1px solid rgba(255,255,255,.15)}
 }
+@media(max-width:760px){
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ff{--lab:0px}
+  .ff .row{grid-template-columns:1fr;min-height:0;padding:6px 0}
+  .ff .row.grp{padding-top:12px}
+  .ff .lab{padding:0 6px 2px 0;margin-bottom:4px;justify-self:start;position:relative;z-index:1;background:#fff}
+  .ff .trk{margin:0 40px}
+  .ff .ticks{margin:0 40px}
+  .ff .vl{left:calc(40px + (100% - 80px) * var(--p))}
+  .feature{padding:22px 18px}
+}
 @media(max-width:640px){
+  html{scroll-padding-top:112px}
   .item{grid-template-columns:1fr}
-  .nav nav a.hide{display:none}
+  .nav .wrap{height:auto;flex-wrap:wrap;padding-top:12px}
+  .nav nav{order:3;width:100%;margin:0;overflow-x:auto;gap:20px;padding:10px 0 12px;scrollbar-width:none}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav nav a{white-space:nowrap}
   .hero{padding:56px 0 0}
   .facts{margin-top:44px}
   .fact b{font-size:22px}
@@ -117,34 +169,37 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
 }
 @media print{.nav,.btns{display:none}.hero{padding:24px 0;background:none;color:var(--ink)}.hero h1,.fact b{color:var(--navy)}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Cosimo Gigante","url":"https://cg4vg8.github.io/","jobTitle":"MSc in Finance student","alumniOf":{"@type":"CollegeOrUniversity","name":"Bocconi University"},"address":{"@type":"PostalAddress","addressLocality":"Milan","addressCountry":"IT"},"sameAs":["https://www.linkedin.com/in/cosimogigante"],"knowsLanguage":["it","en","es","fr","de"]}</script>
 </head>
 <body>
 
+<a class="skip" href="#about"><span lang="it">Vai al contenuto</span><span lang="en">Skip to content</span></a>
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top">Cosimo Gigante</a>
-    <nav>
-      <a class="hide" href="#about"><span lang="it">Profilo</span><span lang="en">About</span></a>
-      <a class="hide" href="#education"><span lang="it">Formazione</span><span lang="en">Education</span></a>
-      <a class="hide" href="#projects"><span lang="it">Progetti</span><span lang="en">Projects</span></a>
-      <a class="hide" href="#experience"><span lang="it">Esperienze</span><span lang="en">Experience</span></a>
-      <a class="hide" href="#contact"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
-      <button class="lang" id="lang" aria-label="Switch language / Cambia lingua">IT</button>
+    <nav aria-label="Sections">
+      <a href="#about"><span lang="it">Profilo</span><span lang="en">About</span></a>
+      <a href="#education"><span lang="it">Formazione</span><span lang="en">Education</span></a>
+      <a href="#projects"><span lang="it">Progetti</span><span lang="en">Projects</span></a>
+      <a href="#experience"><span lang="it">Esperienze</span><span lang="en">Experience</span></a>
+      <a href="#skills"><span lang="it">Competenze</span><span lang="en">Skills</span></a>
+      <a href="#contact"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
     </nav>
+    <button class="lang" id="lang" aria-label="Switch language / Cambia lingua">IT</button>
   </div>
 </header>
 
 <div class="hero" id="top">
   <div class="wrap">
-    <p class="eyebrow"><span lang="it">Finanza · Milano</span><span lang="en">Finance · Milan</span></p>
+    <p class="status"><i></i><span><span lang="it">Disponibile per internship 2027 · IB, markets, corporate banking, AM</span><span lang="en">Open to 2027 internships · IB, markets, corporate banking, AM</span></span></p>
     <h1>Cosimo Gigante</h1>
     <p class="role">
       <span lang="it">MSc in Finance, Università Bocconi · Valutazione d'azienda, derivati, analisi di portafoglio</span>
       <span lang="en">MSc in Finance, Bocconi University · Company valuation, derivatives, portfolio analytics</span>
     </p>
     <p class="lead">
-      <span lang="it">Studente della laurea magistrale in Finance alla Bocconi, dopo una triennale in Economia e Finanza chiusa con 110/110 e lode. Affianco a una solida base accademica il lavoro su casi reali: valutazioni d'azienda, modelli di portafoglio e una struttura di trasferimento del rischio con derivati. Cerco un'internship per il 2027 in investment banking, markets, corporate banking o asset management.</span>
-      <span lang="en">MSc in Finance student at Bocconi, following a BSc in Economics and Finance completed with 110/110 cum laude. I combine a rigorous academic grounding with applied work on real cases: company valuations, portfolio models and a derivatives-based risk-transfer structure. I am seeking a 2027 internship in investment banking, markets, corporate banking or asset management.</span>
+      <span lang="it">Studente della laurea magistrale in Finance alla Bocconi, dopo una triennale in Economia e Finanza chiusa con 110/110 e lode. Affianco a una solida base accademica il lavoro su casi reali: valutazioni d'azienda, modelli di portafoglio e una struttura di trasferimento del rischio con derivati.</span>
+      <span lang="en">MSc in Finance student at Bocconi, following a BSc in Economics and Finance completed with 110/110 cum laude. I combine a rigorous academic grounding with applied work on real cases: company valuations, portfolio models and a derivatives-based risk-transfer structure.</span>
     </p>
     <div class="btns">
       <a class="btn p" href="CV.pdf" target="_blank" rel="noopener" data-cv><span lang="it">Scarica il CV</span><span lang="en">Download CV</span></a>
@@ -231,6 +286,32 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
     <div class="sec-head">
       <p class="eyebrow"><span lang="it">Progetti</span><span lang="en">Projects</span></p>
       <h2><span lang="it">Lavori selezionati</span><span lang="en">Selected work</span></h2>
+    </div>
+    <div class="feature">
+      <p class="ctx"><span lang="it">In evidenza · progetto di gruppo (6 persone) · data di valutazione 31/12/2025</span><span lang="en">Featured · group project (team of 6) · valuation date 31 Dec 2025</span></p>
+      <h3><span lang="it">BAE Systems: football field e raccomandazione d'offerta</span><span lang="en">BAE Systems: football field and offer recommendation</span></h3>
+      <p class="sub"><span lang="it">Valore per azione implicito per metodo: due DCF (60% del peso) e multipli forward 2026E (40%). Il fair value ponderato è sotto il prezzo di mercato, quindi per un acquirente la raccomandazione è aprire sotto il prezzo e fissare un limite massimo.</span><span lang="en">Implied value per share by method: two DCFs (60% weight) and 2026E forward multiples (40%). The weighted fair value sits below the market price, so the buyer's recommendation is to open below market and set a walk-away price.</span></p>
+      <div class="kpis">
+        <div class="kpi fv"><b data-num data-it="£15,50" data-en="£15.50">£15.50</b><span><span lang="it">fair value per azione</span><span lang="en">fair value per share</span></span></div>
+        <div class="kpi"><b data-num data-it="£17,14" data-en="£17.14">£17.14</b><span><span lang="it">prezzo di mercato (fair value −9,6%)</span><span lang="en">market price (fair value 9.6% below)</span></span></div>
+        <div class="kpi"><b data-num data-it="£13,50" data-en="£13.50">£13.50</b><span><span lang="it">offerta di apertura</span><span lang="en">opening offer</span></span></div>
+        <div class="kpi"><b data-num data-it="£18,00" data-en="£18.00">£18.00</b><span><span lang="it">prezzo di walk-away</span><span lang="en">walk-away price</span></span></div>
+      </div>
+      <div class="ff" role="img" aria-label="Football field: DCF FCFO £11.60–15.27, DCF FCFE £14.14–17.52, EV/EBITDA 2026E £16.04–22.90, P/E 2026E £14.57–19.44, weighted range £13.50–18.00; fair value £15.50, market price £17.14">
+        <div class="ff-top"></div>
+        <div class="vl" style="--p:.3667"><span>FV £15.50</span></div>
+        <div class="vl mk" style="--p:.476"><span><span lang="it">Mercato £17.14</span><span lang="en">Market £17.14</span></span></div>
+        <div class="row grp"><div class="lab"><span lang="it">Valore intrinseco · 60%</span><span lang="en">Intrinsic value · 60%</span></div><div></div></div>
+        <div class="row"><div class="lab">DCF asset-side (FCFO) <small>· 40%</small></div><div class="trk"><div class="bar" style="left:10.67%;width:24.47%"><em class="l">11.60</em><em class="r">15.27</em></div></div></div>
+        <div class="row"><div class="lab">DCF equity-side (FCFE) <small>· 20%</small></div><div class="trk"><div class="bar" style="left:27.6%;width:22.53%"><em class="l">14.14</em><em class="r">17.52</em></div></div></div>
+        <div class="row grp"><div class="lab"><span lang="it">Multipli forward · 40%</span><span lang="en">Forward multiples · 40%</span></div><div></div></div>
+        <div class="row"><div class="lab">EV/EBITDA 2026E <small>· 20%</small></div><div class="trk"><div class="bar m" style="left:40.27%;width:45.73%"><em class="l">16.04</em><em class="r">22.90</em></div></div></div>
+        <div class="row"><div class="lab">P/E 2026E <small>· 20%</small></div><div class="trk"><div class="bar m" style="left:30.47%;width:32.4%"><em class="l">14.57</em><em class="r">19.44</em></div></div></div>
+        <div class="row grp"><div class="lab"><span lang="it">Sintesi</span><span lang="en">Summary</span></div><div></div></div>
+        <div class="row"><div class="lab"><span lang="it">Range di valutazione ponderato</span><span lang="en">Weighted valuation range</span></div><div class="trk"><div class="bar w" style="left:23.33%;width:30%"><em class="l">13.50</em><em class="r">18.00</em></div></div></div>
+        <div class="axis"><div></div><div class="ticks"><span style="left:0">£10</span><span style="left:33.33%">£15</span><span style="left:66.67%">£20</span><span style="left:100%">£25</span></div></div>
+      </div>
+      <p class="note"><span lang="it">Range DCF: analisi di sensitività su WACC/Ke e crescita perpetua. Range dei multipli: primo-terzo quartile dei peer. Fonte: report di valutazione del gruppo, dicembre 2026.</span><span lang="en">DCF ranges: sensitivity to WACC/Ke and perpetual growth. Multiples ranges: peer first-to-third quartile. Source: team valuation report, December 2026.</span></p>
     </div>
     <div class="cards">
       <div class="card">
