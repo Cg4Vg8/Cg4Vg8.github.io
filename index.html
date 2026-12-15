@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosimo Gigante | MSc Finance, Bocconi</title>
+<meta name="claude:search" content="A bilingual English/Italian personal website for a finance student: profile, education, selected valuation, derivatives and portfolio projects, experience, skills and contact details. Navy and white layout with serif headings, key-figure strip and a language toggle. Works like an online CV or résumé portfolio.">
+
+<meta name="description" content="Cosimo Gigante - MSc in Finance student at Bocconi University (BSc 110/110 cum laude). Company valuation, derivatives and portfolio analytics. Seeking a 2027 finance internship.">
+<style>
+:root{--bg:#fff;--ink:#0f172a;--body:#334155;--mute:#64748b;--line:#e5e7eb;--navy:#0b2545;--navy2:#13315c;--acc:#1d4ed8;--gold:#b08d57;--soft:#f7f8fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+html[lang=it] [lang=en],html[lang=en] [lang=it]{display:none!important}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.serif{font-family:Georgia,"Times New Roman",serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+/* nav */
+header.nav{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:700;color:var(--navy);letter-spacing:.2px}
+.logo:hover{text-decoration:none}
+.nav nav{display:flex;gap:22px;align-items:center;font-size:14px}
+.nav nav a{color:var(--mute)}.nav nav a:hover{color:var(--navy);text-decoration:none}
+.lang{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;color:var(--navy);font-weight:700;letter-spacing:.5px}
+.lang:hover{border-color:var(--navy)}
+
+/* hero */
+.hero{background:linear-gradient(140deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:84px 0 0}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2.5px;color:var(--gold);font-weight:700;margin:0 0 14px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(38px,7vw,60px);line-height:1.05;margin:0 0 14px;letter-spacing:-.5px}
+.hero .role{font-size:clamp(16px,2.4vw,19px);color:#cbd5e1;margin:0 0 24px}
+.hero p.lead{max-width:680px;color:#e2e8f0;font-size:17px;margin:0 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:600;font-size:15px;transition:background .15s}
+.btn.p{background:#fff;color:var(--navy)}.btn.p:hover{text-decoration:none;background:#e2e8f0}
+.btn.s{border:1px solid rgba(255,255,255,.45);color:#fff}.btn.s:hover{text-decoration:none;background:rgba(255,255,255,.1)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid rgba(255,255,255,.15)}
+.fact{padding:22px 18px 26px 0}
+.fact+.fact{padding-left:18px;border-left:1px solid rgba(255,255,255,.15)}
+.fact b{display:block;font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:26px;color:#fff;line-height:1.2}
+.fact span{font-size:13px;color:#94a3b8}
+
+/* sections */
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--soft)}
+.sec-head{margin:0 0 34px}
+.sec-head .eyebrow{color:var(--acc);margin-bottom:8px}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(26px,4vw,32px);color:var(--navy);margin:0;line-height:1.2}
+
+/* about */
+.about{display:grid;grid-template-columns:1.35fr 1fr;gap:48px}
+.about p{margin:0 0 16px;color:var(--body);font-size:17px}
+.about p:first-child{font-size:19px;color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+.pillars{border-left:2px solid var(--gold);padding-left:24px}
+.pillar{margin-bottom:22px}.pillar:last-child{margin-bottom:0}
+.pillar h3{font-size:15px;color:var(--navy);margin:0 0 4px}
+.pillar p{font-size:14.5px!important;color:var(--mute)!important;margin:0!important;font-family:inherit!important;line-height:1.6!important}
+
+/* timeline items */
+.item{display:grid;grid-template-columns:170px 1fr;gap:6px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0;padding-top:0}
+.item .when{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums;padding-top:2px}
+.item h3{margin:0;font-size:18px;color:var(--navy)}
+.item .org{color:var(--acc);font-size:15px;font-weight:500;margin:2px 0 10px}
+.item p{margin:0;color:var(--body)}
+.item ul{margin:0;padding-left:18px;color:var(--body)}
+.item li{margin-bottom:6px}.item li:last-child{margin-bottom:0}
+
+/* project cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:8px;padding:24px;display:flex;flex-direction:column}
+.card .ctx{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:var(--mute);font-weight:600;margin:0 0 8px}
+.card h3{margin:0 0 10px;font-size:18px;color:var(--navy);line-height:1.35}
+.card p{margin:0 0 12px;font-size:15px;color:var(--body)}
+.card .out{font-size:14.5px;color:var(--ink);background:var(--soft);border-left:3px solid var(--gold);padding:10px 12px;border-radius:0 6px 6px 0}
+.card .out b{color:var(--navy)}
+.tags{margin-top:auto;padding-top:14px}
+.tag{display:inline-block;font-size:12px;color:var(--navy);background:#eef2f7;border-radius:4px;padding:2px 8px;margin:0 4px 4px 0;font-weight:500}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 32px}
+.skills h3{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;margin:0 0 10px;color:var(--navy)}
+.chips span{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 12px;margin:0 6px 7px 0;font-size:14px;color:var(--body)}
+.chips span span{border:0;padding:0;margin:0;background:none}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+.contact p{color:var(--body);font-size:17px;margin:14px 0 0}
+.clist{border:1px solid var(--line);border-radius:8px;padding:22px 24px;background:#fff}
+.clist .lbl{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:var(--mute);font-weight:600}
+.clist a.row{display:block;margin:2px 0 14px;font-size:16px;word-break:break-word}
+.btn.n{background:var(--navy);color:#fff}.btn.n:hover{text-decoration:none;background:var(--navy2)}
+
+footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
+.ph{background:#fef9c3;border-radius:3px;padding:0 3px}
+
+@media(max-width:760px){
+  .about,.contact{grid-template-columns:1fr;gap:32px}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){padding-left:0;border-left:0}
+  .fact:nth-child(n+3){border-top:1px solid rgba(255,255,255,.15)}
+}
+@media(max-width:640px){
+  .item{grid-template-columns:1fr}
+  .nav nav a.hide{display:none}
+  .hero{padding:56px 0 0}
+  .facts{margin-top:44px}
+  .fact b{font-size:22px}
+  section{padding:56px 0}
+}
+@media print{.nav,.btns{display:none}.hero{padding:24px 0;background:none;color:var(--ink)}.hero h1,.fact b{color:var(--navy)}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">Cosimo Gigante</a>
+    <nav>
+      <a class="hide" href="#about"><span lang="it">Profilo</span><span lang="en">About</span></a>
+      <a class="hide" href="#education"><span lang="it">Formazione</span><span lang="en">Education</span></a>
+      <a class="hide" href="#projects"><span lang="it">Progetti</span><span lang="en">Projects</span></a>
+      <a class="hide" href="#experience"><span lang="it">Esperienze</span><span lang="en">Experience</span></a>
+      <a class="hide" href="#contact"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
+      <button class="lang" id="lang" aria-label="Switch language / Cambia lingua">IT</button>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="it">Finanza · Milano</span><span lang="en">Finance · Milan</span></p>
+    <h1>Cosimo Gigante</h1>
+    <p class="role">
+      <span lang="it">MSc in Finance, Università Bocconi · Valutazione d'azienda, derivati, analisi di portafoglio</span>
+      <span lang="en">MSc in Finance, Bocconi University · Company valuation, derivatives, portfolio analytics</span>
+    </p>
+    <p class="lead">
+      <span lang="it">Studente della laurea magistrale in Finance alla Bocconi, dopo una triennale in Economia e Finanza chiusa con 110/110 e lode. Affianco a una solida base accademica il lavoro su casi reali: valutazioni d'azienda, modelli di portafoglio e strutture di copertura con derivati. Cerco un'internship per il 2027 in investment banking, markets, corporate banking o asset management.</span>
+      <span lang="en">MSc in Finance student at Bocconi, following a BSc in Economics and Finance completed with 110/110 cum laude. I combine a rigorous academic grounding with applied work on real cases: company valuations, portfolio models and derivatives-based hedging structures. I am seeking a 2027 internship in investment banking, markets, corporate banking or asset management.</span>
+    </p>
+    <div class="btns">
+      <a class="btn p" href="CV.pdf" target="_blank" rel="noopener" data-cv><span lang="it">Scarica il CV</span><span lang="en">Download CV</span></a>
+      <a class="btn s" href="https://www.linkedin.com/in/cosimogigante" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn s" href="mailto:cosimogigante@gmail.com"><span lang="it">Scrivimi</span><span lang="en">Email me</span></a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>110/110</b><span><span lang="it">e lode, BSc Economia e Finanza</span><span lang="en">cum laude, BSc Economics &amp; Finance</span></span></div>
+      <div class="fact"><b data-num data-it="29,1" data-en="29.1">29.1</b><span><span lang="it">media su 30</span><span lang="en">GPA out of 30</span></span></div>
+      <div class="fact"><b>2028</b><span><span lang="it">MSc in Finance (previsto)</span><span lang="en">MSc in Finance (expected)</span></span></div>
+      <div class="fact"><b>5</b><span><span lang="it">lingue: IT, EN, ES, FR, DE</span><span lang="en">languages: IT, EN, ES, FR, DE</span></span></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span lang="it">Profilo</span><span lang="en">About</span></p>
+      <h2><span lang="it">Dalla teoria ai numeri</span><span lang="en">From theory to numbers</span></h2>
+    </div>
+    <div class="about">
+      <div>
+        <p><span lang="it">Mi interessa capire come le scelte strategiche e di finanziamento di un'azienda si traducono in valore, e come quel valore si misura.</span><span lang="en">I am interested in how a company's strategic and financing decisions translate into value, and in how that value is measured.</span></p>
+        <p><span lang="it">Negli ultimi mesi ho lavorato su casi concreti: la valutazione buy-side di BAE Systems con il mio gruppo di corso, un DCF sul settore automotive con dati FactSet per la Bocconi Students Quantitative Finance Association, un ottimizzatore di portafoglio in Python e una soluzione di trasferimento del rischio sismico basata su un CAT bond.</span><span lang="en">Over the past months I have worked on concrete cases: a buy-side valuation of BAE Systems with my course team, an automotive-sector DCF on FactSet data for the Bocconi Students Quantitative Finance Association, a Python portfolio optimiser and a seismic risk-transfer solution built around a CAT bond.</span></p>
+        <p><span lang="it">Il mio metodo: scomporre un problema in ipotesi e driver, verificarne la logica con i numeri e comunicare il risultato in modo chiaro. Ho studiato a Milano e a Barcellona, lavoro in italiano, inglese e spagnolo e sono disponibile a trasferirmi in Europa.</span><span lang="en">My approach: break a problem down into assumptions and drivers, test the logic quantitatively and communicate the result clearly. I have studied in Milan and Barcelona, work in Italian, English and Spanish, and am open to relocating across Europe.</span></p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <h3><span lang="it">Valutazione d'azienda</span><span lang="en">Company valuation</span></h3>
+          <p><span lang="it">DCF asset-side ed equity-side, WACC, multipli di borsa, transazioni precedenti, riclassificazione dei bilanci.</span><span lang="en">Asset-side and equity-side DCF, WACC, trading multiples, precedent transactions, restated financial statements.</span></p>
+        </div>
+        <div class="pillar">
+          <h3><span lang="it">Derivati e rischio</span><span lang="en">Derivatives &amp; risk</span></h3>
+          <p><span lang="it">CAT bond e swap parametrici, spread equi e basis risk, VaR e CVaR.</span><span lang="en">Parametric CAT bonds and swaps, fair spreads and basis risk, VaR and CVaR.</span></p>
+        </div>
+        <div class="pillar">
+          <h3><span lang="it">Dati e programmazione</span><span lang="en">Data &amp; programming</span></h3>
+          <p><span lang="it">Python, R, Excel, Bloomberg Terminal, FactSet.</span><span lang="en">Python, R, Excel, Bloomberg Terminal, FactSet.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span lang="it">Formazione</span><span lang="en">Education</span></p>
+      <h2><span lang="it">Percorso accademico</span><span lang="en">Academic background</span></h2>
+    </div>
+    <div class="item">
+      <div class="when"><span lang="it">Set 2026 – Lug 2028<br>(previsto)</span><span lang="en">Sep 2026 – Jul 2028<br>(expected)</span></div>
+      <div>
+        <h3>MSc in Finance</h3>
+        <p class="org"><span lang="it">Università Bocconi, Milano</span><span lang="en">Bocconi University, Milan</span></p>
+        <p><span lang="it">Primo anno, con corsi di investment banking, corporate finance (business valuation), empirical finance, quantitative finance e derivati, financial reporting and analysis.</span><span lang="en">First year, with courses in investment banking, corporate finance (business valuation), empirical finance, quantitative finance and derivatives, and financial reporting and analysis.</span></p>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when"><span lang="it">Set 2023 – Lug 2026</span><span lang="en">Sep 2023 – Jul 2026</span></div>
+      <div>
+        <h3><span lang="it">Laurea triennale in Economia e Finanza</span><span lang="en">BSc in Economics and Finance</span></h3>
+        <p class="org"><span lang="it">Università Bocconi, Milano · 110/110 e lode · media 29,1/30</span><span lang="en">Bocconi University, Milan · 110/110 cum laude · GPA 29.1/30</span></p>
+        <ul>
+          <li><span lang="it"><b>Tesi:</b> confronto empirico tra ETF obbligazionari perpetui e a scadenza definita, con analisi del profilo rischio/rendimento e del comportamento nelle fasi di stress di mercato.</span><span lang="en"><b>Dissertation:</b> an empirical comparison of perpetual and target-maturity bond ETFs, analysing their risk/return profile and their behaviour during periods of market stress.</span></li>
+          <li><span lang="it"><b>Corsi principali:</b> metodi quantitativi per la finanza, Excel modelling, risk management con derivati.</span><span lang="en"><b>Key courses:</b> quantitative methods for finance, Excel modelling, risk management with derivatives.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when"><span lang="it">Set 2025 – Dic 2025</span><span lang="en">Sep 2025 – Dec 2025</span></div>
+      <div>
+        <h3><span lang="it">Semestre di scambio Erasmus+</span><span lang="en">Erasmus+ exchange semester</span></h3>
+        <p class="org"><span lang="it">Universitat Pompeu Fabra, Barcellona</span><span lang="en">Universitat Pompeu Fabra, Barcelona</span></p>
+        <p><span lang="it">Corporate finance, economia internazionale, teoria dei grafi applicata e contabilità analitica, in un contesto internazionale in cui ho migliorato anche lo spagnolo.</span><span lang="en">Corporate finance, international economics, applied graph theory and cost accounting, in an international setting that also strengthened my Spanish.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span lang="it">Progetti</span><span lang="en">Projects</span></p>
+      <h2><span lang="it">Lavori selezionati</span><span lang="en">Selected work</span></h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <p class="ctx"><span lang="it">Corso di Business Valuation · team di 6 · dic 2026</span><span lang="en">Business Valuation course · team of 6 · Dec 2026</span></p>
+        <h3><span lang="it">BAE Systems plc: valutazione buy-side</span><span lang="en">BAE Systems plc: buy-side valuation</span></h3>
+        <p><span lang="it">Report di valutazione su un gruppo britannico dell'aerospazio e della difesa. Abbiamo riclassificato i bilanci 2021–2025, costruito previsioni fino al 2030 e stimato il WACC con un beta bottom-up; il DCF asset-side ed equity-side è stato verificato con multipli EV/EBITDA e P/E e con transazioni precedenti.</span><span lang="en">Valuation report on a British aerospace and defence group. We restated the 2021–2025 financials, built forecasts to 2030 and estimated the WACC with a bottom-up beta; the asset-side and equity-side DCF was cross-checked against EV/EBITDA and P/E multiples and precedent transactions.</span></p>
+        <p class="out"><span lang="it"><b>Risultato:</b> fair value di £15,50 per azione, il 9,6% sotto il prezzo di mercato; offerta di apertura raccomandata a £13,50.</span><span lang="en"><b>Outcome:</b> fair value of £15.50 per share, 9.6% below the market price; recommended opening offer of £13.50.</span></p>
+        <div class="tags"><span class="tag">DCF</span><span class="tag">WACC</span><span class="tag"><span lang="it">Multipli</span><span lang="en">Multiples</span></span><span class="tag">Excel</span></div>
+      </div>
+      <div class="card">
+        <p class="ctx"><span lang="it">Risk Management with Derivatives · team di 5 · feb–giu 2026</span><span lang="en">Risk Management with Derivatives · team of 5 · Feb–Jun 2026</span></p>
+        <h3><span lang="it">CAT bond e derivati assicurativi</span><span lang="en">CAT bonds &amp; insurance-linked derivatives</span></h3>
+        <p><span lang="it">Per un assicuratore esposto al rischio sismico abbiamo progettato una protezione su due livelli: un CAT bond parametrico per gli eventi estremi, con probabilità annua pari o inferiore all'1%, e un catastrophe swap OTC per le esposizioni concentrate su singole faglie.</span><span lang="en">For an insurer exposed to seismic risk, we designed two-layer protection: a parametric CAT bond for extreme events with an annual probability of 1% or less, and an OTC catastrophe swap for exposures concentrated on specific fault lines.</span></p>
+        <p class="out"><span lang="it"><b>Risultato:</b> spread equi e basis risk stimati con i modelli CRR e di credit derivatives; rischi residui (basis, rollover, coverage gap) individuati con le possibili mitigazioni.</span><span lang="en"><b>Outcome:</b> fair spreads and basis risk assessed with CRR and credit-derivatives frameworks; residual basis, rollover and coverage-gap risks identified, with mitigants.</span></p>
+        <div class="tags"><span class="tag"><span lang="it">Derivati</span><span lang="en">Derivatives</span></span><span class="tag">Structuring</span><span class="tag">ILS</span></div>
+      </div>
+      <div class="card">
+        <p class="ctx"><span lang="it">BSQFA · equity team · 2026</span><span lang="en">BSQFA · equity team · 2026</span></p>
+        <h3><span lang="it">DCF sul settore automotive</span><span lang="en">Automotive-sector DCF</span></h3>
+        <p><span lang="it">Modello di valutazione DCF alimentato da dati FactSet live, affiancato da un'analisi per trading comparables.</span><span lang="en">A DCF valuation model fed by live FactSet data, alongside a trading comparables analysis.</span></p>
+        <p class="out"><span lang="it"><b>Il mio contributo:</b> rendere trasparenti logica e input del modello e verificare che le ipotesi operative si riflettessero in modo coerente su cash flow e multipli.</span><span lang="en"><b>My contribution:</b> keeping the model's logic and inputs transparent, and checking that operating assumptions flowed consistently into cash flows and multiples.</span></p>
+        <div class="tags"><span class="tag">DCF</span><span class="tag">Trading comps</span><span class="tag">FactSet</span></div>
+      </div>
+      <div class="card">
+        <p class="ctx"><span lang="it">BSQFA · Python · 2026</span><span lang="en">BSQFA · Python · 2026</span></p>
+        <h3><span lang="it">Ottimizzatore di portafoglio</span><span lang="en">Portfolio optimiser</span></h3>
+        <p><span lang="it">Applicazione Python (Streamlit) sugli universi S&amp;P 100, FTSE 100 e FTSE MIB: ottimizzazione media-varianza di Markowitz e Black-Litterman, covarianza Ledoit-Wolf, VaR/CVaR, contributi al rischio e backtesting out-of-sample.</span><span lang="en">A Python (Streamlit) application covering the S&amp;P 100, FTSE 100 and FTSE MIB: Markowitz mean-variance and Black-Litterman optimisation, Ledoit-Wolf covariance, VaR/CVaR, risk contributions and out-of-sample backtesting.</span></p>
+        <p class="out"><span lang="it"><b>In pratica:</b> converte i pesi ottimali in un numero di azioni da acquistare dato un budget.</span><span lang="en"><b>In practice:</b> converts optimal weights into a number of shares to buy for a given budget.</span></p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Portfolio</span><span class="tag">Risk</span></div>
+      </div>
+      <div class="card">
+        <p class="ctx"><span lang="it">Metodologia finanziaria · apr 2026 – oggi</span><span lang="en">Financial methodology · Apr 2026 – present</span></p>
+        <h3><span lang="it">Piattaforma AI di screening azionario e di portafoglio</span><span lang="en">AI-powered stock &amp; portfolio screening platform</span></h3>
+        <p><span lang="it">Piattaforma che usa l'AI per selezionare titoli e analizzare portafogli. Ho contribuito alla metodologia finanziaria: metriche di valutazione, redditività, crescita e rischio, criteri di screening e formule di analisi di portafoglio, definiti e poi validati.</span><span lang="en">A platform that uses AI to screen stocks and analyse portfolios. I contributed to its financial methodology: valuation, profitability, growth and risk metrics, screening criteria and portfolio-analysis formulas, each defined and then validated.</span></p>
+        <p class="out"><span lang="it"><b>Il mio ruolo:</b> il ponte tra finanza e tecnologia, traducendo i requisiti finanziari in specifiche di implementazione per il team di sviluppo.</span><span lang="en"><b>My role:</b> bridging finance and technology, turning financial requirements into implementation specifications for the development team.</span></p>
+        <div class="tags"><span class="tag">Screening</span><span class="tag"><span lang="it">Metriche</span><span lang="en">Metrics</span></span><span class="tag">AI</span></div>
+      </div>
+      <div class="card">
+        <p class="ctx"><span lang="it">Tesi triennale · Bocconi · 2026</span><span lang="en">BSc dissertation · Bocconi · 2026</span></p>
+        <h3><span lang="it">ETF obbligazionari perpetui e a scadenza</span><span lang="en">Perpetual vs target-maturity bond ETFs</span></h3>
+        <p><span lang="it">Analisi empirica che confronta le due famiglie di ETF obbligazionari per profilo rischio/rendimento e comportamento nelle fasi di stress di mercato.</span><span lang="en">An empirical study comparing the two families of bond ETFs by risk/return profile and by behaviour during periods of market stress.</span></p>
+        <div class="tags"><span class="tag">Fixed income</span><span class="tag">ETF</span><span class="tag"><span lang="it">Analisi empirica</span><span lang="en">Empirical analysis</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span lang="it">Esperienze</span><span lang="en">Experience</span></p>
+      <h2><span lang="it">Ruoli e attività</span><span lang="en">Roles &amp; activities</span></h2>
+    </div>
+    <div class="item">
+      <div class="when"><span lang="it">Mar 2026 – oggi</span><span lang="en">Mar 2026 – present</span></div>
+      <div>
+        <h3>Associate</h3>
+        <p class="org">Bocconi Students Quantitative Finance Association · <span lang="it">Milano</span><span lang="en">Milan</span></p>
+        <ul>
+          <li><span lang="it">Con l'equity team ho sviluppato un modello DCF per il settore automotive su dati FactSet live e la relativa analisi per trading comparables.</span><span lang="en">Developed, with the equity team, a DCF model for the automotive sector on live FactSet data and the related trading comparables analysis.</span></li>
+          <li><span lang="it">Ho costruito in Python un ottimizzatore di portafoglio (Markowitz, Black-Litterman, VaR/CVaR) con backtesting out-of-sample.</span><span lang="en">Built a Python portfolio optimiser (Markowitz, Black-Litterman, VaR/CVaR) with out-of-sample backtesting.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when"><span lang="it">Apr 2026 – oggi</span><span lang="en">Apr 2026 – present</span></div>
+      <div>
+        <h3>Financial Methodology Contributor</h3>
+        <p class="org"><span lang="it">Piattaforma di screening azionario e di portafoglio basata sull'AI · Milano</span><span lang="en">AI-Powered Stock &amp; Portfolio Screening Platform · Milan</span></p>
+        <ul>
+          <li><span lang="it">Definisco e valido le metriche di valutazione, redditività, crescita e rischio, i criteri di screening e le formule di analisi di portafoglio.</span><span lang="en">Define and validate the valuation, profitability, growth and risk metrics, screening criteria and portfolio-analysis formulas.</span></li>
+          <li><span lang="it">Traduco i requisiti finanziari in specifiche di implementazione per il team di sviluppo.</span><span lang="en">Translate financial requirements into implementation specifications for the development team.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><span lang="it">Competenze</span><span lang="en">Skills</span></p>
+      <h2><span lang="it">Strumenti e lingue</span><span lang="en">Tools &amp; languages</span></h2>
+    </div>
+    <div class="skills">
+      <div>
+        <h3><span lang="it">Analisi e modelli</span><span lang="en">Analysis &amp; modelling</span></h3>
+        <div class="chips"><span>Excel (financial modelling)</span><span>DCF</span><span><span lang="it">Multipli</span><span lang="en">Trading comps</span></span><span><span lang="it">Derivati</span><span lang="en">Derivatives</span></span><span>Portfolio analytics</span></div>
+      </div>
+      <div>
+        <h3><span lang="it">Piattaforme dati</span><span lang="en">Data platforms</span></h3>
+        <div class="chips"><span>Bloomberg Terminal</span><span>FactSet</span><span>Power BI</span><span>Access</span></div>
+      </div>
+      <div>
+        <h3><span lang="it">Programmazione</span><span lang="en">Programming</span></h3>
+        <div class="chips"><span><span lang="it">Python (avanzato)</span><span lang="en">Python (proficient)</span></span><span><span lang="it">R (buono)</span><span lang="en">R (good)</span></span><span><span lang="it">SQL (base)</span><span lang="en">SQL (basic)</span></span><span><span lang="it">MATLAB (base)</span><span lang="en">MATLAB (basic)</span></span></div>
+      </div>
+      <div>
+        <h3><span lang="it">Lingue</span><span lang="en">Languages</span></h3>
+        <div class="chips"><span><span lang="it">Italiano (madrelingua)</span><span lang="en">Italian (native)</span></span><span><span lang="it">Inglese (C1)</span><span lang="en">English (C1)</span></span><span><span lang="it">Spagnolo (B1)</span><span lang="en">Spanish (B1)</span></span><span><span lang="it">Francese (A1)</span><span lang="en">French (A1)</span></span><span><span lang="it">Tedesco (A1)</span><span lang="en">German (A1)</span></span></div>
+      </div>
+      <div>
+        <h3><span lang="it">Certificazioni</span><span lang="en">Certifications</span></h3>
+        <div class="chips"><span>Bloomberg Market Concepts (BMC)</span><span>Bloomberg Spreadsheet Analysis (BSA)</span><span>ICDL Full Standard &amp; Expert</span></div>
+      </div>
+      <div>
+        <h3><span lang="it">Corsi Bocconi</span><span lang="en">Bocconi training</span></h3>
+        <div class="chips"><span><span lang="it">Analisi statistica con RStudio</span><span lang="en">Statistical Analysis with RStudio</span></span><span>Data Analytics &amp; Generative AI</span><span>Python for Data Analysis</span><span>Introduction to Machine Learning</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow" style="color:var(--acc);margin-bottom:8px"><span lang="it">Contatti</span><span lang="en">Contact</span></p>
+      <h2><span lang="it">Parliamone</span><span lang="en">Let's talk</span></h2>
+      <p><span lang="it">Cerco un'internship per il 2027, summer, off-cycle o curricolare, a Milano o in un'altra città europea. Sono cittadino UE e disponibile a trasferirmi.</span><span lang="en">I am looking for a 2027 internship, summer, off-cycle or curricular, in Milan or elsewhere in Europe. I hold EU citizenship and am open to relocation.</span></p>
+      <p style="margin-top:24px"><a class="btn n" href="CV.pdf" target="_blank" rel="noopener" data-cv><span lang="it">Scarica il CV (PDF)</span><span lang="en">Download CV (PDF)</span></a></p>
+    </div>
+    <div class="clist">
+      <div class="lbl">Email</div>
+      <a class="row" href="mailto:cosimogigante@gmail.com">cosimogigante@gmail.com</a>
+      <div class="lbl">LinkedIn</div>
+      <a class="row" href="https://www.linkedin.com/in/cosimogigante" target="_blank" rel="noopener">linkedin.com/in/cosimogigante</a>
+      <div class="lbl"><span lang="it">Sede</span><span lang="en">Based in</span></div>
+      <div style="font-size:16px"><span lang="it">Milano, Italia</span><span lang="en">Milan, Italy</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Cosimo Gigante · <span lang="it">Milano</span><span lang="en">Milan</span></footer>
+
+<script>
+(function(){
+  var h=document.documentElement,b=document.getElementById('lang');
+  var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+  var l=saved==='it'?'it':'en';
+  function set(x){h.lang=x;b.textContent=x==='it'?'EN':'IT';document.querySelectorAll('[data-num]').forEach(function(e){e.textContent=e.getAttribute('data-'+x)});try{localStorage.setItem('lang',x)}catch(e){}}
+  set(l);
+  b.onclick=function(){set(h.lang==='it'?'en':'it')};
+  document.getElementById('y').textContent=new Date().getFullYear();
+
+  /* CV: inside the Claude viewer use the downloads capability; elsewhere the plain link opens CV.pdf */
+  var dl=null;
+  try{if(window.claude&&window.claude.use){window.claude.use('downloads').then(function(n){dl=n}).catch(function(){})}}catch(e){}
+  document.querySelectorAll('[data-cv]').forEach(function(a){
+    a.addEventListener('click',function(ev){
+      if(!dl)return;
+      ev.preventDefault();
+      fetch('CV.pdf').then(function(r){if(!r.ok)throw 0;return r.blob()})
+        .then(function(b){return dl.save({filename:'Cosimo_Gigante_CV.pdf',data:b})})
+        .catch(function(err){if(!err||!err.code||err.code==='unavailable'||err.code==='host_unavailable'){window.location.href='CV.pdf'}});
+    });
+  });
+})();
+</script>
+</body>
+</html>
