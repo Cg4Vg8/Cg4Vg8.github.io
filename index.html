@@ -26,6 +26,8 @@ header.nav{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filte
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:700;color:var(--navy);letter-spacing:.2px}
 .logo:hover{text-decoration:none}
+.logo{white-space:nowrap}
+@media(max-width:900px) and (min-width:641px){.nav nav{gap:14px;font-size:13px;margin-right:14px}.logo{font-size:17px}}
 .nav nav{display:flex;gap:22px;align-items:center;font-size:14px;margin:0 22px 0 auto}
 .nav nav a{color:var(--mute)}.nav nav a:hover{color:var(--navy);text-decoration:none}
 .lang{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;color:var(--navy);font-weight:700;letter-spacing:.5px}
@@ -255,12 +257,12 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
     </div>
     <div class="cards">
       <div class="card">
-        <p class="ctx"><span lang="it">Corso di Business Valuation · team di 6 · dic 2026</span><span lang="en">Business Valuation course · team of 6 · Dec 2026</span></p>
+        <p class="ctx"><span lang="it">Corso di Business Valuation · team di 6 · ott–dic 2026</span><span lang="en">Business Valuation course · team of 6 · Oct–Dec 2026</span></p>
         <h3><span lang="it">BAE Systems plc: valutazione buy-side</span><span lang="en">BAE Systems plc: buy-side valuation</span></h3>
         <p><span lang="it">Report di valutazione su un gruppo britannico dell'aerospazio e della difesa. Abbiamo riclassificato i bilanci 2021–2025, costruito previsioni fino al 2030 e stimato il WACC con un beta bottom-up; il DCF asset-side ed equity-side è stato verificato con multipli EV/EBITDA e P/E e con transazioni precedenti.</span><span lang="en">Valuation report on a British aerospace and defence group. We restated the 2021–2025 financials, built forecasts to 2030 and estimated the WACC with a bottom-up beta; the asset-side and equity-side DCF was cross-checked against EV/EBITDA and P/E multiples and precedent transactions.</span></p>
         <p class="out"><span lang="it"><b>Risultato:</b> fair value di £15,50 per azione, il 9,6% sotto il prezzo di mercato; offerta di apertura raccomandata a £13,50.</span><span lang="en"><b>Outcome:</b> fair value of £15.50 per share, 9.6% below the market price; recommended opening offer of £13.50.</span></p>
         <div class="tags"><span class="tag">DCF</span><span class="tag">WACC</span><span class="tag"><span lang="it">Multipli</span><span lang="en">Multiples</span></span><span class="tag">Excel</span></div>
-        <div class="links"><a class="dl" href="works/BAE_Systems_Valuation_Model.xlsx" download><b class="x">XLSX</b><span lang="it">Modello di valutazione</span><span lang="en">Valuation model</span> <small>DCF · WACC · <span lang="it">multipli</span><span lang="en">multiples</span></small></a></div>
+        <div class="links"><a class="dl" href="works/BAE_Systems_Valuation_Report.pdf" target="_blank" rel="noopener"><b>PDF</b><span lang="it">Report</span><span lang="en">Report</span> <small><span lang="it">34 pagine</span><span lang="en">34 pages</span></small></a><a class="dl" href="works/BAE_Systems_Valuation_Model.xlsx" download><b class="x">XLSX</b><span lang="it">Modello di valutazione</span><span lang="en">Valuation model</span> <small>DCF · WACC · <span lang="it">multipli</span><span lang="en">multiples</span></small></a></div>
       </div>
       <div class="card">
         <p class="ctx"><span lang="it">Metodologia finanziaria · apr 2026 – oggi</span><span lang="en">Financial methodology · Apr 2026 – present</span></p>
@@ -270,18 +272,18 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
         <div class="tags"><span class="tag">Screening</span><span class="tag"><span lang="it">Metriche</span><span lang="en">Metrics</span></span><span class="tag">AI</span></div>
       </div>
       <div class="card">
-        <p class="ctx"><span lang="it">BSQFA · equity team · 2026</span><span lang="en">BSQFA · equity team · 2026</span></p>
-        <h3><span lang="it">DCF sul settore automotive</span><span lang="en">Automotive-sector DCF</span></h3>
-        <p><span lang="it">Modello di valutazione DCF alimentato da dati FactSet live, affiancato da un'analisi per trading comparables.</span><span lang="en">A DCF valuation model fed by live FactSet data, alongside a trading comparables analysis.</span></p>
-        <p class="out"><span lang="it"><b>Il mio contributo:</b> rendere trasparenti logica e input del modello e verificare che le ipotesi operative si riflettessero in modo coerente su cash flow e multipli.</span><span lang="en"><b>My contribution:</b> keeping the model's logic and inputs transparent, and checking that operating assumptions flowed consistently into cash flows and multiples.</span></p>
-        <div class="tags"><span class="tag">DCF</span><span class="tag">Trading comps</span><span class="tag">FactSet</span></div>
-      </div>
-      <div class="card">
         <p class="ctx"><span lang="it">BSQFA · Python · 2026</span><span lang="en">BSQFA · Python · 2026</span></p>
         <h3><span lang="it">Ottimizzatore di portafoglio</span><span lang="en">Portfolio optimiser</span></h3>
         <p><span lang="it">Applicazione Python (Streamlit) sugli universi S&amp;P 100, FTSE 100 e FTSE MIB: ottimizzazione media-varianza di Markowitz e Black-Litterman, covarianza Ledoit-Wolf, VaR/CVaR, contributi al rischio e backtesting out-of-sample.</span><span lang="en">A Python (Streamlit) application covering the S&amp;P 100, FTSE 100 and FTSE MIB: Markowitz mean-variance and Black-Litterman optimisation, Ledoit-Wolf covariance, VaR/CVaR, risk contributions and out-of-sample backtesting.</span></p>
         <p class="out"><span lang="it"><b>In pratica:</b> converte i pesi ottimali in un numero di azioni da acquistare dato un budget.</span><span lang="en"><b>In practice:</b> converts optimal weights into a number of shares to buy for a given budget.</span></p>
         <div class="tags"><span class="tag">Python</span><span class="tag">Portfolio</span><span class="tag">Risk</span></div>
+      </div>
+      <div class="card">
+        <p class="ctx"><span lang="it">BSQFA · equity team · 2026</span><span lang="en">BSQFA · equity team · 2026</span></p>
+        <h3><span lang="it">DCF sul settore automotive</span><span lang="en">Automotive-sector DCF</span></h3>
+        <p><span lang="it">Modello di valutazione DCF alimentato da dati FactSet live, affiancato da un'analisi per trading comparables.</span><span lang="en">A DCF valuation model fed by live FactSet data, alongside a trading comparables analysis.</span></p>
+        <p class="out"><span lang="it"><b>Il mio contributo:</b> rendere trasparenti logica e input del modello e verificare che le ipotesi operative si riflettessero in modo coerente su cash flow e multipli.</span><span lang="en"><b>My contribution:</b> keeping the model's logic and inputs transparent, and checking that operating assumptions flowed consistently into cash flows and multiples.</span></p>
+        <div class="tags"><span class="tag">DCF</span><span class="tag">Trading comps</span><span class="tag">FactSet</span></div>
       </div>
       <div class="card">
         <p class="ctx"><span lang="it">Tesi triennale · Bocconi · lug 2026</span><span lang="en">BSc dissertation · Bocconi · Jul 2026</span></p>
@@ -297,7 +299,7 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
         <p><span lang="it">Per un assicuratore esposto al rischio sismico abbiamo progettato una protezione su due livelli: un CAT bond parametrico per gli eventi estremi, con probabilità annua pari o inferiore all'1%, e un catastrophe swap OTC per le esposizioni concentrate su singole faglie.</span><span lang="en">For an insurer exposed to seismic risk, we designed two-layer protection: a parametric CAT bond for extreme events with an annual probability of 1% or less, and an OTC catastrophe swap for exposures concentrated on specific fault lines.</span></p>
         <p class="out"><span lang="it"><b>Risultato:</b> spread equi e basis risk stimati con i modelli CRR e di credit derivatives; rischi residui (basis, rollover, coverage gap) individuati con le possibili mitigazioni.</span><span lang="en"><b>Outcome:</b> fair spreads and basis risk assessed with CRR and credit-derivatives frameworks; residual basis, rollover and coverage-gap risks identified, with mitigants.</span></p>
         <div class="tags"><span class="tag"><span lang="it">Derivati</span><span lang="en">Derivatives</span></span><span class="tag">Structuring</span><span class="tag">ILS</span></div>
-        <div class="links"><a class="dl" href="works/CAT_Bond_Pricing_Model.xlsx" download><b class="x">XLSX</b><span lang="it">Modello di pricing</span><span lang="en">Pricing model</span> <small>CRR · CAT bond · <span lang="it">sensitività</span><span lang="en">sensitivities</span></small></a></div>
+        <div class="links"><a class="dl" href="works/CAT_Bond_Report.pdf" target="_blank" rel="noopener"><b>PDF</b><span lang="it">Report</span><span lang="en">Report</span> <small><span lang="it">14 pagine</span><span lang="en">14 pages</span></small></a><a class="dl" href="works/CAT_Bond_Presentation.pdf" target="_blank" rel="noopener"><b>PDF</b><span lang="it">Slide</span><span lang="en">Slides</span> <small>25</small></a><a class="dl" href="works/CAT_Bond_Pricing_Model.xlsx" download><b class="x">XLSX</b><span lang="it">Modello di pricing</span><span lang="en">Pricing model</span> <small>CRR · CAT bond · <span lang="it">sensitività</span><span lang="en">sensitivities</span></small></a></div>
       </div>
     </div>
   </div>
@@ -326,8 +328,8 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
         <h3>Associate</h3>
         <p class="org">Bocconi Students Quantitative Finance Association · <span lang="it">Milano</span><span lang="en">Milan</span></p>
         <ul>
-          <li><span lang="it">Nell'equity team lavoro su valutazioni d'azienda con dati di mercato reali: DCF e trading comparables sul settore automotive, su FactSet.</span><span lang="en">Member of the equity team, working on company valuations with real market data: DCF and trading comparables on the automotive sector, using FactSet.</span></li>
           <li><span lang="it">Sviluppo strumenti quantitativi in Python, tra cui un ottimizzatore di portafoglio con misure di rischio e backtesting.</span><span lang="en">Develop quantitative tools in Python, including a portfolio optimiser with risk measures and backtesting.</span></li>
+          <li><span lang="it">Nell'equity team lavoro su valutazioni d'azienda con dati di mercato reali: DCF e trading comparables sul settore automotive, su FactSet.</span><span lang="en">Member of the equity team, working on company valuations with real market data: DCF and trading comparables on the automotive sector, using FactSet.</span></li>
         </ul>
       </div>
     </div>
