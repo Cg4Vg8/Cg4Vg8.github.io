@@ -5,12 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cosimo Gigante | MSc Finance, Bocconi</title>
 <meta name="claude:search" content="A bilingual English/Italian personal website for a finance student: profile, education, selected valuation, derivatives and portfolio projects, experience, skills and contact details. Navy and white layout with serif headings, key-figure strip and a language toggle. Works like an online CV or résumé portfolio.">
-
 <meta name="description" content="Cosimo Gigante - MSc in Finance student at Bocconi University (BSc 110/110 cum laude). Company valuation, derivatives and portfolio analytics. Seeking a 2027 finance internship.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cosimo Gigante | MSc Finance, Bocconi">
+<meta property="og:description" content="MSc in Finance student at Bocconi (BSc 110/110 cum laude). Company valuation, derivatives and portfolio analytics. Seeking a 2027 finance internship.">
+<meta property="og:url" content="https://cg4vg8.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b2545'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3ECG%3C/text%3E%3C/svg%3E">
 <style>
 :root{--bg:#fff;--ink:#0f172a;--body:#334155;--mute:#64748b;--line:#e5e7eb;--navy:#0b2545;--navy2:#13315c;--acc:#1d4ed8;--gold:#b08d57;--soft:#f7f8fa}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
 html[lang=it] [lang=en],html[lang=en] [lang=it]{display:none!important}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
@@ -61,7 +65,7 @@ h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2
 
 /* timeline items */
 .item{display:grid;grid-template-columns:170px 1fr;gap:6px 32px;padding:26px 0;border-top:1px solid var(--line)}
-.item:first-of-type{border-top:0;padding-top:0}
+.sec-head+.item{border-top:0;padding-top:0}
 .item .when{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums;padding-top:2px}
 .item h3{margin:0;font-size:18px;color:var(--navy)}
 .item .org{color:var(--acc);font-size:15px;font-weight:500;margin:2px 0 10px}
@@ -70,7 +74,7 @@ h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(2
 .item li{margin-bottom:6px}.item li:last-child{margin-bottom:0}
 
 /* project cards */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
 .card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:8px;padding:24px;display:flex;flex-direction:column}
 .card .ctx{font-size:12px;text-transform:uppercase;letter-spacing:1.2px;color:var(--mute);font-weight:600;margin:0 0 8px}
 .card h3{margin:0 0 10px;font-size:18px;color:var(--navy);line-height:1.35}
@@ -139,8 +143,8 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
       <span lang="en">MSc in Finance, Bocconi University · Company valuation, derivatives, portfolio analytics</span>
     </p>
     <p class="lead">
-      <span lang="it">Studente della laurea magistrale in Finance alla Bocconi, dopo una triennale in Economia e Finanza chiusa con 110/110 e lode. Affianco a una solida base accademica il lavoro su casi reali: valutazioni d'azienda, modelli di portafoglio e strutture di copertura con derivati. Cerco un'internship per il 2027 in investment banking, markets, corporate banking o asset management.</span>
-      <span lang="en">MSc in Finance student at Bocconi, following a BSc in Economics and Finance completed with 110/110 cum laude. I combine a rigorous academic grounding with applied work on real cases: company valuations, portfolio models and derivatives-based hedging structures. I am seeking a 2027 internship in investment banking, markets, corporate banking or asset management.</span>
+      <span lang="it">Studente della laurea magistrale in Finance alla Bocconi, dopo una triennale in Economia e Finanza chiusa con 110/110 e lode. Affianco a una solida base accademica il lavoro su casi reali: valutazioni d'azienda, modelli di portafoglio e una struttura di trasferimento del rischio con derivati. Cerco un'internship per il 2027 in investment banking, markets, corporate banking o asset management.</span>
+      <span lang="en">MSc in Finance student at Bocconi, following a BSc in Economics and Finance completed with 110/110 cum laude. I combine a rigorous academic grounding with applied work on real cases: company valuations, portfolio models and a derivatives-based risk-transfer structure. I am seeking a 2027 internship in investment banking, markets, corporate banking or asset management.</span>
     </p>
     <div class="btns">
       <a class="btn p" href="CV.pdf" target="_blank" rel="noopener" data-cv><span lang="it">Scarica il CV</span><span lang="en">Download CV</span></a>
@@ -151,7 +155,7 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
       <div class="fact"><b>110/110</b><span><span lang="it">e lode, BSc Economia e Finanza</span><span lang="en">cum laude, BSc Economics &amp; Finance</span></span></div>
       <div class="fact"><b data-num data-it="29,1" data-en="29.1">29.1</b><span><span lang="it">media su 30</span><span lang="en">GPA out of 30</span></span></div>
       <div class="fact"><b>2028</b><span><span lang="it">MSc in Finance (previsto)</span><span lang="en">MSc in Finance (expected)</span></span></div>
-      <div class="fact"><b>5</b><span><span lang="it">lingue: IT, EN, ES, FR, DE</span><span lang="en">languages: IT, EN, ES, FR, DE</span></span></div>
+      <div class="fact"><b>C1</b><span><span lang="it">inglese · spagnolo B1, francese e tedesco A1</span><span lang="en">English · Spanish B1, French and German A1</span></span></div>
     </div>
   </div>
 </div>
@@ -166,7 +170,7 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
       <div>
         <p><span lang="it">Mi interessa capire come le scelte strategiche e di finanziamento di un'azienda si traducono in valore, e come quel valore si misura.</span><span lang="en">I am interested in how a company's strategic and financing decisions translate into value, and in how that value is measured.</span></p>
         <p><span lang="it">Negli ultimi mesi ho lavorato su casi concreti: la valutazione buy-side di BAE Systems con il mio gruppo di corso, un DCF sul settore automotive con dati FactSet per la Bocconi Students Quantitative Finance Association, un ottimizzatore di portafoglio in Python e una soluzione di trasferimento del rischio sismico basata su un CAT bond.</span><span lang="en">Over the past months I have worked on concrete cases: a buy-side valuation of BAE Systems with my course team, an automotive-sector DCF on FactSet data for the Bocconi Students Quantitative Finance Association, a Python portfolio optimiser and a seismic risk-transfer solution built around a CAT bond.</span></p>
-        <p><span lang="it">Il mio metodo: scomporre un problema in ipotesi e driver, verificarne la logica con i numeri e comunicare il risultato in modo chiaro. Ho studiato a Milano e a Barcellona, lavoro in italiano, inglese e spagnolo e sono disponibile a trasferirmi in Europa.</span><span lang="en">My approach: break a problem down into assumptions and drivers, test the logic quantitatively and communicate the result clearly. I have studied in Milan and Barcelona, work in Italian, English and Spanish, and am open to relocating across Europe.</span></p>
+        <p><span lang="it">Il mio metodo: scomporre un problema in ipotesi e driver, verificarne la logica con i numeri e comunicare il risultato in modo chiaro. Ho studiato a Milano e a Barcellona, parlo italiano, inglese e spagnolo e sono disponibile a trasferirmi in Europa.</span><span lang="en">My approach: break a problem down into assumptions and drivers, test the logic quantitatively and communicate the result clearly. I have studied in Milan and Barcelona, speak Italian, English and Spanish, and am open to relocating across Europe.</span></p>
       </div>
       <div class="pillars">
         <div class="pillar">
@@ -286,8 +290,8 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
         <h3>Associate</h3>
         <p class="org">Bocconi Students Quantitative Finance Association · <span lang="it">Milano</span><span lang="en">Milan</span></p>
         <ul>
-          <li><span lang="it">Con l'equity team ho sviluppato un modello DCF per il settore automotive su dati FactSet live e la relativa analisi per trading comparables.</span><span lang="en">Developed, with the equity team, a DCF model for the automotive sector on live FactSet data and the related trading comparables analysis.</span></li>
-          <li><span lang="it">Ho costruito in Python un ottimizzatore di portafoglio (Markowitz, Black-Litterman, VaR/CVaR) con backtesting out-of-sample.</span><span lang="en">Built a Python portfolio optimiser (Markowitz, Black-Litterman, VaR/CVaR) with out-of-sample backtesting.</span></li>
+          <li><span lang="it">Nell'equity team lavoro su valutazioni d'azienda con dati di mercato reali: DCF e trading comparables sul settore automotive, su FactSet.</span><span lang="en">Member of the equity team, working on company valuations with real market data: DCF and trading comparables on the automotive sector, using FactSet.</span></li>
+          <li><span lang="it">Sviluppo strumenti quantitativi in Python, tra cui un ottimizzatore di portafoglio con misure di rischio e backtesting.</span><span lang="en">Develop quantitative tools in Python, including a portfolio optimiser with risk measures and backtesting.</span></li>
         </ul>
       </div>
     </div>
@@ -297,8 +301,8 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
         <h3>Financial Methodology Contributor</h3>
         <p class="org"><span lang="it">Piattaforma di screening azionario e di portafoglio basata sull'AI · Milano</span><span lang="en">AI-Powered Stock &amp; Portfolio Screening Platform · Milan</span></p>
         <ul>
-          <li><span lang="it">Definisco e valido le metriche di valutazione, redditività, crescita e rischio, i criteri di screening e le formule di analisi di portafoglio.</span><span lang="en">Define and validate the valuation, profitability, growth and risk metrics, screening criteria and portfolio-analysis formulas.</span></li>
-          <li><span lang="it">Traduco i requisiti finanziari in specifiche di implementazione per il team di sviluppo.</span><span lang="en">Translate financial requirements into implementation specifications for the development team.</span></li>
+          <li><span lang="it">Contribuisco alla parte finanziaria della metodologia: quali metriche usare, come calcolarle e come validarle.</span><span lang="en">Contribute the financial side of the methodology: which metrics to use, how to compute them and how to validate them.</span></li>
+          <li><span lang="it">Faccio da punto di contatto tra finanza e sviluppo, trasformando i requisiti in specifiche di implementazione.</span><span lang="en">Act as the link between finance and development, turning requirements into implementation specifications.</span></li>
         </ul>
       </div>
     </div>
@@ -345,7 +349,7 @@ footer{padding:30px 0;color:var(--mute);font-size:13px;text-align:center}
     <div>
       <p class="eyebrow" style="color:var(--acc);margin-bottom:8px"><span lang="it">Contatti</span><span lang="en">Contact</span></p>
       <h2><span lang="it">Parliamone</span><span lang="en">Let's talk</span></h2>
-      <p><span lang="it">Cerco un'internship per il 2027, summer, off-cycle o curricolare, a Milano o in un'altra città europea. Sono cittadino UE e disponibile a trasferirmi.</span><span lang="en">I am looking for a 2027 internship, summer, off-cycle or curricular, in Milan or elsewhere in Europe. I hold EU citizenship and am open to relocation.</span></p>
+      <p><span lang="it">Cerco un'internship per il 2027 (summer, off-cycle o curricolare) a Milano o in un'altra città europea. Sono cittadino UE e disponibile a trasferirmi.</span><span lang="en">I am looking for a 2027 internship (summer, off-cycle or curricular) in Milan or elsewhere in Europe. I hold EU citizenship and am open to relocation.</span></p>
       <p style="margin-top:24px"><a class="btn n" href="CV.pdf" target="_blank" rel="noopener" data-cv><span lang="it">Scarica il CV (PDF)</span><span lang="en">Download CV (PDF)</span></a></p>
     </div>
     <div class="clist">
